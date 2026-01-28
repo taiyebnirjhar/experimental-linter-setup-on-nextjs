@@ -5,11 +5,11 @@ if git diff --check | grep -q 'conflict'; then
 fi
 
 # Check if yarn.lock exists and run the appropriate package manager
-if [ -f yarn.lock ] || [ -f bun.lockb ]; then
+if [ -f yarn.lock ]; then
   echo "yarn.lock found. Running 'yarn install'."
   yarn install
-elif [ -f bun.lockb ]; then
-  echo "bun.lockb found. Running 'bun install'."
+elif [ -f bun.lock ] || [ -f bun.lockb ]; then
+  echo "bun lock file found. Running 'bun install'."
   bun install
 else
   echo "No lock file found. Running 'npm install'."
