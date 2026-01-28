@@ -5,7 +5,7 @@ if git diff --check | grep -q 'conflict'; then
 fi
 
 # Check if yarn.lock exists and run the appropriate package manager
-if [ -f yarn.lock ]; then
+if [ -f yarn.lock ] || [ -f bun.lockb ]; then
   echo "yarn.lock found. Running 'yarn install'."
   yarn install
 elif [ -f bun.lockb ]; then

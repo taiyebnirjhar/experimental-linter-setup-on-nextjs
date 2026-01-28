@@ -4,7 +4,7 @@ if npx lint-staged; then
   if [ -f yarn.lock ]; then
     echo "yarn.lock found. Running 'yarn install'."
     yarn build
-  elif [ -f bun.lockb ]; then
+  elif [ -f bun.lock ] || [ -f bun.lockb ]; then
     echo "bun.lockb found. Running 'bun install'."
     bun run build
   else
