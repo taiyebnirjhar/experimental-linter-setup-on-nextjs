@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "stivo.tailwind-fold",
+    "wallabyjs.console-ninja",
+    "dracula-theme.theme-dracula",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}
